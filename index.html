@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sunset Salon — Free Build Preview</title>
+<meta name="description" content="Step behind the chair in Sunset Salon. Explore four makeovers from an illustrated offline salon simulator for Windows.">
+<meta name="theme-color" content="#211225">
+<meta property="og:title" content="Sunset Salon">
+<meta property="og:description" content="Four clients. Two looks each. Slide between the before and after.">
+<meta property="og:image" content="https://babycrttv.github.io/Sunset-Salon-Preview/cover.webp">
+<link rel="icon" href="sun.svg">
+<link rel="preload" href="cover.webp" as="image">
+<link rel="stylesheet" href="salon.css">
+<script defer src="lookbook.js"></script>
+</head>
+<body>
+<header id="home">
+<nav><a class="brand" href="#home"><img width="46" height="46" src="sun.svg" alt="">SUNSET SALON</a>
+<div><a href="#looks">Lookbook</a><a href="#game">The game</a></div>
+<button id="play" aria-pressed="false" aria-label="Play After Hours"><span class="sound"><i></i><i></i><i></i><i></i><i></i></span><span id="track">Play soundtrack</span></button>
+<audio preload="none" src="after-hours.wav"></audio></nav>
+<div class="hero">
+<h1><em>Sunset</em> <b>SALON</b></h1>
+<p>Step behind the chair in an illustrated salon simulator. Build a look from the first cut to the final portrait.</p>
+<a class="cta" href="#looks">Explore the looks <span>↓</span></a>
+</div>
+<div class="status"><span>Windows PC</span><span>In development</span></div>
+</header>
+<main>
+<section id="looks">
+<div class="copy">
+<small>01 &nbsp; / &nbsp; THE LOOKBOOK</small>
+<h2>Before <em>&amp;</em> after</h2>
+<p>Pick a client and drag the divider to see what changed.</p>
+<div class="tabs" aria-label="Choose a client" role="group"></div>
+<div class="caption" aria-live="polite"><h3></h3><p></p></div>
+</div>
+<figure>
+<div class="compare">
+<img class="after" width="760" height="840" src="look-0-1.webp" alt="Piper with copper curls">
+<img class="before" width="760" height="840" src="look-0-0.webp" alt="Piper with straight dark hair">
+<span class="left">Before</span><span class="right">After</span>
+<div class="rule"><b>‹ &nbsp; ›</b></div>
+<input type="range" min="0" max="100" value="44" aria-label="Reveal before and after">
+</div>
+</figure>
+</section>
+<section id="game">
+<div class="copy"><small>02 &nbsp; / &nbsp; INSIDE THE GAME</small><h2>Free <em>Build</em></h2>
+<p>Start with a face or jump straight to the outfit. Layer color, makeup, piercings and ink, then pick an expression and frame the shot. Save the look on your PC and come back for a touch-up.</p></div>
+<button id="enlarge" aria-label="Enlarge game screenshot"><img loading="lazy" width="1440" height="810" src="studio.jpg" alt="Free Build hair selection in Sunset Salon"><span>View fullscreen &nbsp; ↗</span></button>
+<div class="stats"><strong>14 <span>face bases</span></strong><strong>6 <span>body types</span></strong><strong>52 <span>hairstyles</span></strong><strong>24 <span>hair colors</span></strong></div>
+</section>
+</main>
+<footer><span>Sunset Salon &nbsp; ✦ &nbsp; Windows PC</span><span>Preview only · No public build yet</span><a href="#home">Back to top &nbsp; ↑</a></footer>
+<dialog><button aria-label="Close screenshot">×</button><img src="studio.jpg" alt="Full view of the Free Build editor"></dialog>
+</body></html>
+
