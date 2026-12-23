@@ -10,14 +10,18 @@
 
 </div>
 
+[**Download now for Windows**](https://github.com/BabyCRTTV/Sunset-Salon-Preview/releases/latest/download/Sunset-Salon.exe) · [Release notes and checksums](https://github.com/BabyCRTTV/Sunset-Salon-Preview/releases/latest)
+
+Requires Windows 10 or 11 x64 and the Microsoft Edge WebView2 Runtime. The preview build is unsigned.
+
 Step behind the chair in **Free Build**. Choose a client, mix cuts and color, layer makeup and accessories, then capture a portrait in the salon.
 
 [Compare four before-and-after looks](https://babycrttv.github.io/Sunset-Salon-Preview/#looks) · [See the editor](https://babycrttv.github.io/Sunset-Salon-Preview/#game)
 
 [![Free Build editor](studio.jpg)](https://babycrttv.github.io/Sunset-Salon-Preview/#game)
 
-The site includes a 26-second sample of *After Hours*, the original score. Use the soundtrack button to listen.
+The site includes a 26-second sample of *After Hours*, one of ten original instrumentals on Sunset FM. Use the soundtrack button to listen.
 
-This repository hosts the public preview. The game is in private development and has no public download.
+This repository hosts the website and packaged Windows releases. The game’s development repository is private.
 
 Font licenses are included under [fonts](fonts/).

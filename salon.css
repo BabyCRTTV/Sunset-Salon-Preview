@@ -19,3 +19,14 @@ footer{border-top:1px solid #fff3;padding-block:32px;color:#ddbaca;font-size:15p
 @media(max-width:950px){nav{height:72px}.hero{margin-left:5vw;width:43vw}.hero p{max-width:17em}section{padding:7vw 5vw}#looks{gap:4%;grid-template-columns:50% 46%}.tabs{margin:20px 0}.caption p{font-size:16px}.tabs button{font-size:14px}.stats span{display:block;margin:0}}
 @media(max-width:730px){header{height:auto;min-height:0;display:block;padding-top:76vw;background:#211124}header:before{content:'';position:absolute;inset:0 0 auto;height:105vw;background:linear-gradient(#170b1cc9,transparent 23%,transparent 55%,#211124 100%),url(cover.webp) right top/auto 105vw;z-index:-1}nav div{display:none}nav{height:64px;font-size:13px}#play{font-size:12px;padding:9px 12px;gap:7px}.brand{font-size:16px;gap:6px}.brand img{width:31px;height:31px}.hero{margin:0 auto;width:92%;text-align:center}h1{font-size:20vw}.hero p{margin:auto;max-width:22em;padding:0 10px}.cta{margin:22px auto}.status{position:static;justify-content:center;font-size:10px;padding:8px 0 36px}section,#looks,#game{display:flex;flex-direction:column;align-items:stretch;gap:18px;padding:52px 6vw}.caption{min-height:120px;padding-top:15px}h2{margin:12px 0}.tabs button{padding:10px 12px}.tabs{gap:6px}.stats{display:grid;grid-template-columns:1fr 1fr;gap:20px;padding-top:20px}.stats strong{font-size:33px}.stats span{display:inline;margin-left:3px;font-size:15px}footer{flex-direction:column;gap:15px;font-size:14px}#game{padding-top:10px}#enlarge span{font-size:12px;bottom:6px;right:6px}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+
+
+.actions{display:flex;align-items:center;gap:18px 24px;flex-wrap:wrap;margin:24px 0 14px}
+.actions .cta{margin:0;gap:14px;padding:15px 23px}
+.explore{font-size:16px;font-weight:700}
+.requirements{font-size:14px;color:#f4d5de;text-shadow:0 1px 4px #260d21}
+.requirements a{text-decoration:underline;text-underline-offset:3px}
+.requirements a:hover,.explore:hover,footer a:hover{color:var(--gold)}
+@media(max-width:1050px){.actions{gap:14px}.actions .cta{padding:14px 18px}.explore{font-size:14px}}
+@media(max-width:730px){.actions{justify-content:center}.requirements{margin-bottom:18px}}
+@media(max-width:365px){.actions{flex-direction:column}}
