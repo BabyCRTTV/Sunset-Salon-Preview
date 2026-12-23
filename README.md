@@ -14,7 +14,7 @@
 
 Requires Windows 10 or 11 x64 and the Microsoft Edge WebView2 Runtime. The preview build is unsigned.
 
-Step behind the chair in **Free Build**. Choose a client, mix cuts and color, layer makeup and accessories, then capture a portrait in the salon.
+Step behind the chair in **Free Build**. Choose from 106 face bases. Mix cuts and color, layer makeup and accessories, or try seven nail shapes on either hand. Save a portrait or export your manicure.
 
 [Compare four before-and-after looks](https://babycrttv.github.io/Sunset-Salon-Preview/#looks) · [See the editor](https://babycrttv.github.io/Sunset-Salon-Preview/#game)
 
