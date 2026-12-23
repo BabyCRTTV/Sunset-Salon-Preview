@@ -20,7 +20,7 @@ Step behind the chair in **Free Build**. Choose a client, mix cuts and color, la
 
 [![Free Build editor](studio.jpg)](https://babycrttv.github.io/Sunset-Salon-Preview/#game)
 
-The site includes a 26-second sample of *After Hours*, one of ten original instrumentals on Sunset FM. Use the soundtrack button to listen.
+The site includes a 26-second sample of *After Hours*, one of sixteen original instrumentals on Sunset FM. Use the soundtrack button to listen.
 
 This repository hosts the website and packaged Windows releases. The game’s development repository is private.
 

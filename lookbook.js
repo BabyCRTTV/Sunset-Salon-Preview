@@ -1,8 +1,8 @@
 const clients=[
- ['Piper','Copper hour','A straight espresso cut gives way to copper curls. A red lip and black jacket finish the look.','straight dark hair','copper curls'],
- ['Andre','Gold rush','Twists add height above the fade. A gold palm shirt picks up the amber in his eyes.','a close buzz cut','twists and a gold shirt'],
- ['Amara','Honey waves','A dark pixie becomes long golden waves with vanilla tips. Berry lipstick brings out the turquoise top.','a dark pixie cut','golden waves'],
- ['Jin','Silver screen','A short brown crop grows into silver curtains. A brow stud catches the studio light.','a short brown crop','silver curtains']
+ ['Look 01','Copper hour','A straight espresso cut gives way to copper curls. A red lip and black jacket finish the look.','straight dark hair','copper curls'],
+ ['Look 02','Gold rush','Twists add height above the fade. A gold palm shirt picks up the amber in his eyes.','a close buzz cut','twists and a gold shirt'],
+ ['Look 03','Honey waves','A dark pixie becomes long golden waves with vanilla tips. Berry lipstick brings out the turquoise top.','a dark pixie cut','golden waves'],
+ ['Look 04','Silver screen','A short brown crop grows into silver curtains. A brow stud catches the studio light.','a short brown crop','silver curtains']
 ]
 const $=s=>document.querySelector(s),tabs=$('.tabs')
 function choose(i){
