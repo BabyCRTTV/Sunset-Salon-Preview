@@ -10,7 +10,7 @@
 
 </div>
 
-[**Download now for Windows**](https://github.com/BabyCRTTV/Sunset-Salon-Preview/releases/latest/download/Sunset-Salon.exe) · [Release notes and checksums](https://github.com/BabyCRTTV/Sunset-Salon-Preview/releases/latest)
+**Windows downloads are paused after a Microsoft Defender alert. Please do not run v0.5.19.**
 
 Requires Windows 10 or 11 x64 and the Microsoft Edge WebView2 Runtime. The preview build is unsigned.
 
